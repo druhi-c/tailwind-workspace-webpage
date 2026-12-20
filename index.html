@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project - Hero Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900 font-sans">
+
+  <!-- Sticky Navbar -->
+  <nav class="sticky top-0 z-50 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
+      <a href="#" class="text-lg font-bold">✦ Project</a>
+
+      <ul class="flex items-center gap-6 text-sm text-slate-600">
+        <li class="hidden md:block"><a href="#" class="hover:text-slate-900">Product</a></li>
+        <li class="hidden md:block"><a href="#" class="hover:text-slate-900">Solutions</a></li>
+        <li class="hidden md:block"><a href="#" class="hover:text-slate-900">Resources</a></li>
+        <li class="hidden md:block"><a href="#" class="hover:text-slate-900">Pricing</a></li>
+        <li><a href="#" class="font-semibold text-slate-900">Log in</a></li>
+        <li>
+          <a href="#" class="bg-slate-900 text-white px-4 py-2 rounded-md hover:bg-slate-700">Get AI free</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-gradient-to-b from-orange-100 to-white px-6 pt-16 pb-24 text-center">
+
+    <!-- Headline -->
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight">
+      Write, plan, share.<br />
+      With AI at your side.
+    </h1>
+
+    <!-- Description -->
+    <p class="mt-6 max-w-xl mx-auto text-base md:text-lg text-slate-600">
+      Project is the connected workspace where better, faster work happens. Now with AI.
+    </p>
+
+    <!-- CTA Buttons -->
+    <div class="relative mt-8 flex justify-center gap-4">
+      <a href="#" class="relative bg-slate-900 text-white font-medium py-3 pl-6 pr-12 rounded-md hover:bg-slate-700">
+        Get AI free
+        <span class="absolute right-5 top-1/2 -translate-y-1/2">→</span>
+      </a>
+      <a href="#" class="bg-blue-600 text-white font-medium px-6 py-3 rounded-md hover:bg-blue-700">
+        Request a demo
+      </a>
+    </div>
+
+    <!-- Dashboard Preview (relative parent) -->
+    <div class="relative mx-auto mt-16 h-[360px] md:h-[440px] max-w-5xl">
+
+      <!-- Main dashboard image, centered with absolute -->
+      <img
+        src="https://picsum.photos/seed/dashboard/800/500"
+        alt="Project dashboard preview"
+        class="absolute top-0 left-1/2 -translate-x-1/2 z-10 w-[320px] md:w-[520px] h-[260px] md:h-[340px] object-cover rounded-xl shadow-2xl"
+      />
+
+      <!-- Tasks Card -->
+      <div class="absolute z-20 left-0 md:left-12 top-40 md:top-48 bg-white shadow-lg rounded-lg p-3 flex items-center gap-3 text-left">
+        <span class="text-2xl">📋</span>
+        <div>
+          <p class="text-sm font-semibold">Tasks</p>
+          <p class="text-xs text-slate-500">12 tasks completed today</p>
+        </div>
+      </div>
+
+      <!-- Project Status Card -->
+      <div class="absolute z-20 right-0 md:right-12 top-8 md:top-16 bg-white shadow-lg rounded-lg p-3 flex items-center gap-3 text-left">
+        <span class="w-8 h-8 flex items-center justify-center rounded bg-green-100 text-green-600 font-bold">✓</span>
+        <div>
+          <p class="text-sm font-semibold">Project Status</p>
+          <p class="text-xs font-semibold text-green-600">On Track</p>
+        </div>
+      </div>
+
+      <!-- Team Activity Card -->
+      <div class="absolute z-20 right-4 md:right-24 bottom-4 md:bottom-8 bg-white shadow-lg rounded-lg p-3 text-left">
+        <p class="text-sm font-semibold mb-2">Team Activity</p>
+        <div class="flex items-center">
+          <img src="https://i.pravatar.cc/40?img=1" alt="Team member 1" class="w-7 h-7 rounded-full border-2 border-white" />
+          <img src="https://i.pravatar.cc/40?img=5" alt="Team member 2" class="w-7 h-7 rounded-full border-2 border-white -ml-2" />
+          <img src="https://i.pravatar.cc/40?img=8" alt="Team member 3" class="w-7 h-7 rounded-full border-2 border-white -ml-2" />
+          <span class="ml-2 text-xs text-slate-500">+5 online</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fixed Chat Widget -->
+  <button
+    class="fixed bottom-6 right-6 z-50 bg-slate-900 text-white w-12 h-12 rounded-lg shadow-lg flex items-center justify-center hover:bg-slate-700"
+    aria-label="Open chat"
+  >
+    💬
+  </button>
+
+</body>
+</html>
